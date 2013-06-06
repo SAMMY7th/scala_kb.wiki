@@ -1,5 +1,6 @@
 ## Scala関西ビギナーズとは
 [@aa7th](https://twitter.com/aa7th)主催のゆるいScala勉強会です。  
+Twitterハッシュタグは#scala_kb。 (旧ハッシュタグ#scala_kansai_beginners)
 今のところ2〜3ヶ月に1回程度、数人によるセッションの後、各々で課題を解く形で開催しています。  
 少しでもScalaに興味があるという方は是非ご参加ください。  
   
