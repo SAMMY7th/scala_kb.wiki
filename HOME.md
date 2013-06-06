@@ -4,7 +4,7 @@ Twitterハッシュタグは#scala_kb。 (旧ハッシュタグ#scala_kansai_beg
 今のところ2〜3ヶ月に1回程度、数人によるセッションの後、各々で課題を解く形で開催しています。  
 少しでもScalaに興味があるという方は是非ご参加ください。  
   
-PlayFrameworkビギナーズもやってます。  
+[PlayFrameworkビギナーズ](https://github.com/SAMMY7th/play_kb/wiki)もやってます。  
   
 ## 次回開催予定
 今のところ未定です。  
