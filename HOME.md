@@ -10,5 +10,5 @@ PlayFrameworkビギナーズもやってます。
 今のところ未定です。  
 
 ## 過去の開催記録
-[Scala関西ビギナーズ 第2回](#scala_kb_2) (2013/04/13)  
-[Scala関西ビギナーズ 第1回](#scala_kb_1) (2012/12/22)  
+[Scala関西ビギナーズ 第2回](https://github.com/SAMMY7th/scala_kb/wiki/Scala関西ビギナーズ第2回) (2013/04/13)  
+[Scala関西ビギナーズ 第1回](https://github.com/SAMMY7th/scala_kb/wiki/Scala関西ビギナーズ第1回) (2012/12/22)  
