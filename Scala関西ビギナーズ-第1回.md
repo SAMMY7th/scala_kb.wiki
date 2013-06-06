@@ -1,3 +1,6 @@
+2012/12/22 13:30〜17:30 [オオサカンスペース](http://www.osakan-space.com)にて開催。    
+参加者 25名 + 発表者、サポートで大体30名。  
+  
 ## 開催概要
 **勉強会本編**  
 [http://atnd.org/events/34707](http://atnd.org/events/34707)  
