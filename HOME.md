@@ -8,6 +8,7 @@ Twitterハッシュタグは#scala_kb。 (旧ハッシュタグ#scala_kansai_beg
 [PlayFrameworkビギナーズ](https://github.com/SAMMY7th/play_kb/wiki)もやってます。  
   
 ## 次回開催予定
+[2/8(土) 第3回 Scala関西ビギナーズ](http://connpass.com/event/4750/) (2014/02/08)  
 [1/18(土) Scalaもくもく会 in Osakan Space](http://connpass.com/event/4680/) (2014/01/18)  
 
 ## 過去の開催記録
