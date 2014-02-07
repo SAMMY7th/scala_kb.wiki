@@ -9,9 +9,9 @@ Twitterハッシュタグは#scala_kb。 (旧ハッシュタグ#scala_kansai_beg
   
 ## 次回開催予定
 [2/8(土) 第3回 Scala関西ビギナーズ](http://connpass.com/event/4750/) (2014/02/08)  
-[1/18(土) Scalaもくもく会 in Osakan Space](http://connpass.com/event/4680/) (2014/01/18)  
 
 ## 過去の開催記録
+[1/18(土) Scalaもくもく会 in Osakan Space](http://connpass.com/event/4680/) (2014/01/18)  
 [11/9(土) Scalaもくもく会 in Osakan Space](http://connpass.com/event/3996/) (2013/11/09)  
 [怖くないScala生放送をみんなで観る会 in 大阪](http://connpass.com/event/3714/) (2013/10/19)  
 [Scala関西ビギナーズ 第2回](https://github.com/SAMMY7th/scala_kb/wiki/scala_kb_2) (2013/04/13)  
