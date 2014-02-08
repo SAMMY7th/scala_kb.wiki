@@ -7,7 +7,7 @@
 [Scala関西ビギナーズ 第3回 : connpass](http://connpass.com/event/4750/)  
   
 **ランチの部**  
-[Scala関西ビギナーズ ランチの部 その3 : ATND](http://connpass.com/event/4774/)  
+[Scala関西ビギナーズ ランチの部 その3 : connpass](http://connpass.com/event/4774/)  
 
 ## 関連記事
 [第3回Scala関西ビギナーズまとめ - Togetterまとめ](http://togetter.com/li/627137)
