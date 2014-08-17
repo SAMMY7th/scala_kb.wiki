@@ -2,15 +2,16 @@
 [@aa7th](https://twitter.com/aa7th)主催のゆるいScala勉強会です。  
 Twitterハッシュタグは#scala_kb。 (旧ハッシュタグ#scala_kansai_beginners)  
 今のところ2〜3ヶ月に1回程度、数人によるセッションの後、各々で課題を解く形で開催しています。  
-また、勉強会前に「[SCALA](http://tabelog.com/osaka/A2701/A270106/27010930/)」というレストランでランチ会を開くのが恒例となっています。  
+また、勉強会前に「[SCALA](http://tabelog.com/osaka/A2701/A270106/27010930/)」というレストランでランチ会を開くのが恒例となっていました。  
 少しでもScalaに興味があるという方は是非ご参加ください。  
   
 [PlayFrameworkビギナーズ](https://github.com/SAMMY7th/play_kb/wiki)もやってます。  
   
 ## 次回開催予定
-[8/16(土) Scalaもくもく会 in Osakan Space](http://connpass.com/event/8075/) (2014/08/16)  
+[Scala関西ビギナーズ 第4回](http://connpass.com/event/8127/) (2014/09/20)  
 
 ## 過去の開催記録
+[8/16(土) Scalaもくもく会 in Osakan Space](http://connpass.com/event/8075/) (2014/08/16)  
 [Scala関西ビギナーズ 第3回](https://github.com/SAMMY7th/scala_kb/wiki/scala_kb_3) (2014/02/08)  
 [1/18(土) Scalaもくもく会 in Osakan Space](http://connpass.com/event/4680/) (2014/01/18)  
 [11/9(土) Scalaもくもく会 in Osakan Space](http://connpass.com/event/3996/) (2013/11/09)  
