@@ -10,7 +10,7 @@
 [http://atnd.org/events/34788](http://atnd.org/events/34788)
 
 ## 関連記事
-[2012/12/22(土) Scala関西ビギナーズ 第1回 | nocono ](http://nocono.net/13)  
+[2012/12/22(土) Scala関西ビギナーズ 第1回 | nocono ](http://nocono.net/13)(発表資料一覧あり)  
 [言葉をポッケに持ち歩こう: Scala関西ビギナーズに行ってきました](http://daiksy.blogspot.jp/2012/12/scala.html)  
 [Scala 関西ビギナーズに参加した - mollifier delta blog](http://mollifier.hatenablog.com/entry/2012/12/23/224705)  
 [Scala関西ビギナーズ 第1回 - 悩めるエンジニアの仕事メモ](http://d.hatena.ne.jp/nara_reimei/20121223/1356203562)  
