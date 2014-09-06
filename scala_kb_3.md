@@ -11,3 +11,5 @@
 
 ## 関連記事
 [第3回Scala関西ビギナーズまとめ - Togetterまとめ](http://togetter.com/li/627137)
+
+[第3回 Scala関西ビギナーズを開催しました。 | nocono](http://nocono.net/32)
