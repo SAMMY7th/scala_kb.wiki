@@ -5,6 +5,9 @@ Twitterハッシュタグは#scala_kb。 (旧ハッシュタグ#scala_kansai_beg
 また、勉強会前に「[SCALA](http://tabelog.com/osaka/A2701/A270106/27010930/)」というレストランでランチ会を開くのが恒例となっていました。  
 少しでもScalaに興味があるという方は是非ご参加ください。  
   
+下記のconnpassグループをウォッチして頂くと、イベントページ作成時に通知されます。  
+[Scala・PlayFramework関西ビギナーズ - connpass](http://connpass.com/series/515/)  
+
 [PlayFrameworkビギナーズ](https://github.com/SAMMY7th/play_kb/wiki)もやってます。  
   
 ## 次回開催予定
