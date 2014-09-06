@@ -10,6 +10,6 @@
 [Scala関西ビギナーズ ランチの部 その2 : ATND](http://atnd.org/events/37821)  
 
 ## 関連記事
-[Scala関西ビギナーズ第2回を開催しました #scala_kb | nocono](http://nocono.net/22)
+[Scala関西ビギナーズ第2回を開催しました #scala_kb | nocono](http://nocono.net/22)(発表資料一覧あり)  
 
 [2013/04/13(土) Scala関西ビギナーズ 第2回 まとめ #scala_kansai_beginners - Togetter](http://togetter.com/li/488269)
