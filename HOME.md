@@ -22,3 +22,5 @@ Twitterハッシュタグは#scala_kb。 (旧ハッシュタグ#scala_kansai_beg
 [怖くないScala生放送をみんなで観る会 in 大阪](http://connpass.com/event/3714/) (2013/10/19)  
 [Scala関西ビギナーズ 第2回](https://github.com/SAMMY7th/scala_kb/wiki/scala_kb_2) (2013/04/13)  
 [Scala関西ビギナーズ 第1回](https://github.com/SAMMY7th/scala_kb/wiki/scala_kb_1) (2012/12/22)  
+
+[リンク集](link)
