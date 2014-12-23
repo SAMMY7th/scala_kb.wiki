@@ -11,6 +11,7 @@
 - [hayasshi/scala_kb_dbalibrary](https://github.com/hayasshi/scala_kb_dbalibrary)
 - [関西Scala勉強会 パターンマッチング](http://www.slideshare.net/naokiwada7/ss-42665235)
 - [2014/12/13 第1回 Scala関西勉強会 play2-memcached supports Play 2.4 ~Play 2.4…](http://www.slideshare.net/mumoshu/20141213-1scala-play2memcachedsupportsplay24howtocreateplay24module)
+- [tnoda-scala • 2014-12-13 第1回 Scala 関西勉強会発表資料](http://tnoda-scala.tumblr.com/post/105194536916/2014-12-13-1-scala)
 
 ## 関連記事
 - [2014/12/13(土) 第1回Scala関西勉強会 - Togetterまとめ](http://togetter.com/li/757560)
