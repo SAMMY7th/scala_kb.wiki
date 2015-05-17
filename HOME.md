@@ -4,16 +4,16 @@ Twitterハッシュタグは#scala_kb。 (旧ハッシュタグ#scala_kansai_beg
 今のところ2〜3ヶ月に1回程度、数人によるセッションの後、アンカンファレンス形式でのグループワークを行う形で開催しています。  
 また、勉強会前に「[SCALA](http://tabelog.com/osaka/A2701/A270106/27010930/)」というレストランでランチ会を開くのが恒例となっていました。  
 少しでもScalaに興味があるという方は是非ご参加ください。  
-  
+
 下記のconnpassグループをウォッチして頂くと、イベントページ作成時に通知されます。  
 [Scala・PlayFramework関西ビギナーズ - connpass](http://connpass.com/series/515/)  
 
 [PlayFrameworkビギナーズ](https://github.com/SAMMY7th/play_kb/wiki)もやってます。  
-  
+
 [お役立ちリンク集](link)
 
 ## 次回開催予定
-今のところ開催予定はありません。  
+[Scala関西 Summit 2015](http://summit.scala-kansai.org/) (2015/08/01)
 
 ## 過去の開催記録
 - [Scala関西勉強会 第1回](scala_kb_5) (2014/12/13)
