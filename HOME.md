@@ -13,7 +13,7 @@ Twitterハッシュタグは#scala_kb。 (旧ハッシュタグ#scala_kansai_beg
 [お役立ちリンク集](link)
 
 ## 次回開催予定
-- [12/13(日) 第2回 Scala関西勉強会](http://connpass.com/event/22544/) (2015/12/04)
+- [12/13(日) 第2回 Scala関西勉強会](http://connpass.com/event/22544/) (2015/12/13)
 
 ## 過去の開催記録
 - [11/4(水) Scalaもくもく会](http://connpass.com/event/21614/) (2015/11/04)
