@@ -6,16 +6,20 @@ Twitterハッシュタグは#scala_kb。 (旧ハッシュタグ#scala_kansai_beg
 少しでもScalaに興味があるという方は是非ご参加ください。  
 
 下記のconnpassグループをウォッチして頂くと、イベントページ作成時に通知されます。  
-[Scala・PlayFramework関西ビギナーズ - connpass](http://connpass.com/series/515/)  
+[Scala・PlayFramework関西勉強会 - connpass](http://connpass.com/series/515/)  
 
 [PlayFrameworkビギナーズ](https://github.com/SAMMY7th/play_kb/wiki)もやってます。  
 
 [お役立ちリンク集](link)
 
 ## 次回開催予定
-- [【大阪】2/24(水) Scalaもくもく会 - connpass](http://connpass.com/event/25806/) (2016/02/24)
+- [7/10(日) 第3回 Scala関西勉強会 - connpass](http://connpass.com/event/32061/)
+- もくもく会は月1で開催中！最新の開催情報は下記connpassページでご確認ください。
+    - [Scala・PlayFramework関西勉強会 - connpass](http://connpass.com/series/515/)
+
 
 ## 過去の開催記録
+- [【大阪】2/24(水) Scalaもくもく会 - connpass](http://connpass.com/event/25806/) (2016/02/24)
 - [【大阪】1/20(水) Scalaもくもく会 - connpass](http://connpass.com/event/24895/) (2016/01/20)
 - [12/21(月) Scalaもくもく会 - connpass](http://connpass.com/event/24044/) (2015/12/21)
 - [Scala関西勉強会 第2回](scala_kb_6) (2015/12/13)
