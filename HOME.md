@@ -13,12 +13,15 @@ Twitterハッシュタグは#scala_kb。 (旧ハッシュタグ#scala_kansai_beg
 [お役立ちリンク集](link)
 
 ## 次回開催予定
-- [7/10(日) 第3回 Scala関西勉強会 - connpass](http://connpass.com/event/32061/)
+- [Scala関西 Summit 2016 - 関西のScala大規模イベント10/8(土)開催](http://summit.scala-kansai.org/)
 - もくもく会は月1で開催中！最新の開催情報は下記connpassページでご確認ください。
     - [Scala・PlayFramework関西勉強会 - connpass](http://connpass.com/series/515/)
 
 
 ## 過去の開催記録
+※ もくもく会は2016年2月以降も月1ペースで開催中！
+
+- [7/10(日) 第3回 Scala関西勉強会 - connpass](http://connpass.com/event/32061/) (2016/07/10)
 - [【大阪】2/24(水) Scalaもくもく会 - connpass](http://connpass.com/event/25806/) (2016/02/24)
 - [【大阪】1/20(水) Scalaもくもく会 - connpass](http://connpass.com/event/24895/) (2016/01/20)
 - [12/21(月) Scalaもくもく会 - connpass](http://connpass.com/event/24044/) (2015/12/21)
