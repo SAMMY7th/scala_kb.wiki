@@ -13,7 +13,8 @@ Twitterハッシュタグは#scala_kb。 (旧ハッシュタグ#scala_kansai_beg
 [お役立ちリンク集](link)
 
 ## 次回開催予定
-- [Scala関西 Summit 2016 - 関西のScala大規模イベント10/8(土)開催](http://summit.scala-kansai.org/)
+- [Scala関西 Summit 2017 - 関西のScala大規模イベント9/9(土)開催](http://summit.scala-kansai.org/)
+- [8/27(日) Scala関西ビギナーズ・改 - connpass](https://connpass.com/event/62871/)
 - もくもく会は月1で開催中！最新の開催情報は下記connpassページでご確認ください。
     - [Scala・PlayFramework関西勉強会 - connpass](http://connpass.com/series/515/)
 
@@ -21,13 +22,16 @@ Twitterハッシュタグは#scala_kb。 (旧ハッシュタグ#scala_kansai_beg
 ## 過去の開催記録
 ※ もくもく会は2016年2月以降も月1ペースで開催中！
 
+- [Scala関西 Summit 2016 - 関西のScala大規模イベント10/8(土)開催](http://summit.scala-kansai.org/2016/)
+    - タイムテーブルに一部セッション動画・資料へのリンクがあります。
 - [7/10(日) 第3回 Scala関西勉強会 - connpass](http://connpass.com/event/32061/) (2016/07/10)
 - [【大阪】2/24(水) Scalaもくもく会 - connpass](http://connpass.com/event/25806/) (2016/02/24)
 - [【大阪】1/20(水) Scalaもくもく会 - connpass](http://connpass.com/event/24895/) (2016/01/20)
 - [12/21(月) Scalaもくもく会 - connpass](http://connpass.com/event/24044/) (2015/12/21)
 - [Scala関西勉強会 第2回](scala_kb_6) (2015/12/13)
 - [11/4(水) Scalaもくもく会](http://connpass.com/event/21614/) (2015/11/04)
-- [Scala関西 Summit 2015](http://summit.scala-kansai.org/) (2015/08/01)
+- [Scala関西 Summit 2015](http://summit.scala-kansai.org/2015/) (2015/08/01)
+    - タイムテーブルに一部セッション動画・資料へのリンクがあります。
 - [Scala関西勉強会 第1回](scala_kb_5) (2014/12/13)
 - [Scala関西ビギナーズ 第4回](scala_kb_4) (2014/09/20)  
 - [8/16(土) Scalaもくもく会 in Osakan Space](http://connpass.com/event/8075/) (2014/08/16)  
